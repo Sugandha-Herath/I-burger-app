@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Place Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="iburger">
+            <h2 id="title">Place Order</h2>
+            <div class="row">
+                <li class="menu">
+                    
+                    <h3>Order ID: <span id="orderId"></span> </h3>
+
+                <input type="text" id="input-customer" placeholder="Input Customer Name">
+                <input type="text" id="input-customer" placeholder="Input Customer ID (TP Number)">
+                <input type="text" id="input-customer" placeholder="Enter Burger Quantity">
+                                <button></button>
+
+                <h6>Order ID: <span id="orderValue"></span> </h6>
+                <div class="btn">
+                <button id="placeOrderbtn">Place Order</button>
+                </div>
+            </li>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        let newOrderId = "0001";
+
+        // display in HTML
+        document.getElementById("orderId").innerHTML = newOrderId;
+    </script>
+</body>
+</html>
